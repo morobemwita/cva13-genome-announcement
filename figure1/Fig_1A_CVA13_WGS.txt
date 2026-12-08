@@ -1,0 +1,62 @@
+Accession	Country	Continent	Serotype
+AF465511	Sweden	Europe	CVA13
+AF499637	Sweden	Europe	CVA13
+DQ995635	Argentina	South America	CVA13
+DQ995636	Argentina	South America	CVA13
+DQ995637	Australia	Oceania	CVA13
+DQ995638	Bangladesh	Asia	CVA13
+DQ995639	Bangladesh	Asia	CVA13
+DQ995640	Bangladesh	Asia	CVA13
+DQ995641	Bangladesh	Asia	CVA13
+DQ995642	Bangladesh	Asia	CVA13
+DQ995643	Bangladesh	Asia	CVA13
+DQ995644	USA	North America	CVA13
+JF260920	France	Europe	CVA13
+JF260921	France	Europe	CVA13
+JF260922	France	Europe	CVA13
+JF260923	France	Europe	CVA13
+MG571836	Venezuela	South America	CVA13
+MG571838	Venezuela	South America	CVA13
+MG571842	Venezuela	South America	CVA13
+MG571857	Venezuela	South America	CVA13
+MN914201	Malawi	Africa	CVA13
+MN914202	Malawi	Africa	CVA13
+MN914203	Malawi	Africa	CVA13
+MN914204	Malawi	Africa	CVA13
+OK570192	Madagascar	Africa	CVA13
+OK570197	Madagascar	Africa	CVA13
+OK570199	Madagascar	Africa	CVA13
+OK570206	Madagascar	Africa	CVA13
+OK570207	Madagascar	Africa	CVA13
+OK570215	Madagascar	Africa	CVA13
+OK570222	Madagascar	Africa	CVA13
+OK570226	Madagascar	Africa	CVA13
+OK570227	Madagascar	Africa	CVA13
+OK570243	Madagascar	Africa	CVA13
+OL955505	Guatemala	South America	CVA13
+OL955507	Guatemala	South America	CVA13
+OL955508	Guatemala	South America	CVA13
+ON383149	Guatemala	South America	CVA13
+ON383155	Guatemala	South America	CVA13
+ON383160	Haiti	South America	CVA13
+PQ119792	France	Europe	CVA13
+PQ889377	Cameroon	Africa	CVA13
+PQ889382	Cameroon	Africa	CVA13
+PQ889385	Cameroon	Africa	CVA13
+PQ889386	Cameroon	Africa	CVA13
+PQ889387	Cameroon	Africa	CVA13
+PQ889388	Cameroon	Africa	CVA13
+PQ889389	Cameroon	Africa	CVA13
+PQ889390	Cameroon	Africa	CVA13
+PQ889391	Cameroon	Africa	CVA13
+KE/KLF/CVA13/001/2022	Kenya	Africa	CVA13
+KE/KLF/CVA13/002/2023	Kenya	Africa	CVA13
+KE/KLF/CVA13/003/2023	Kenya	Africa	CVA13
+KE/KLF/CVA13/004/2024	Kenya	Africa	CVA13
+KE/KLF/CVA13/005/2024	Kenya	Africa	CVA13
+KE/KLF/CVA13/006/2025	Kenya	Africa	CVA13
+MG692413	Ethiopia	Africa	CVA13
+OK570221	Madagascar	Africa	CVA13
+OK570215	Madagascar	Africa	CVA13
+OK570203	Madagascar	Africa	CVA13
+OK570212	Madagascar	Africa	CVA13
